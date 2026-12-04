@@ -1,0 +1,768 @@
+{
+  "title": "The Plymouth Home Report",
+  "geography": "PL1–PL9 postcode districts in the PLYMOUTH post town; these are not Plymouth City Council boundaries",
+  "status": "official-land-registry-derived",
+  "method": "Rolling 12-month median prices and registered sales, HMLR category A, property types D/S/T/F, post town PLYMOUTH. YoY comparisons of adjacent 12-month medians; only displayed where both periods have at least 20 transactions. Not a constant-quality index.",
+  "data_origin": "https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file",
+  "source_updated": "2026-12-04",
+  "land_registry_release": "2026-10",
+  "date_note": "Recent months may be incomplete. HM Land Registry revises past transactions in subsequent releases. Yearly files were used to reflect corrections.",
+  "reports": [
+    {
+      "month": "2026-08",
+      "label": "August 2026",
+      "start": "2025-09-01",
+      "end": "2026-08-31",
+      "source": "HM Land Registry yearly Price Paid Data, retrieved 2026-12-04",
+      "areas": {
+        "PL1": {
+          "all": {
+            "median": 180000,
+            "sales": 314,
+            "yoy": -2.3
+          },
+          "D": {
+            "median": 445000,
+            "sales": 2,
+            "yoy": null
+          },
+          "S": {
+            "median": 151000,
+            "sales": 7,
+            "yoy": null
+          },
+          "T": {
+            "median": 248500,
+            "sales": 102,
+            "yoy": 3.5
+          },
+          "F": {
+            "median": 149000,
+            "sales": 203,
+            "yoy": -6.9
+          }
+        },
+        "PL2": {
+          "all": {
+            "median": 206000,
+            "sales": 437,
+            "yoy": 7.6
+          },
+          "D": {
+            "median": 319000,
+            "sales": 10,
+            "yoy": null
+          },
+          "S": {
+            "median": 245500,
+            "sales": 124,
+            "yoy": 0.2
+          },
+          "T": {
+            "median": 200000,
+            "sales": 245,
+            "yoy": 6.8
+          },
+          "F": {
+            "median": 117500,
+            "sales": 58,
+            "yoy": -0.2
+          }
+        },
+        "PL3": {
+          "all": {
+            "median": 265000,
+            "sales": 436,
+            "yoy": 6.0
+          },
+          "D": {
+            "median": 402750,
+            "sales": 38,
+            "yoy": 14.3
+          },
+          "S": {
+            "median": 287400,
+            "sales": 137,
+            "yoy": 3.6
+          },
+          "T": {
+            "median": 251500,
+            "sales": 206,
+            "yoy": 2.7
+          },
+          "F": {
+            "median": 142500,
+            "sales": 55,
+            "yoy": -1.7
+          }
+        },
+        "PL4": {
+          "all": {
+            "median": 193000,
+            "sales": 375,
+            "yoy": -2.5
+          },
+          "D": {
+            "median": 172500,
+            "sales": 1,
+            "yoy": null
+          },
+          "S": {
+            "median": 236750,
+            "sales": 14,
+            "yoy": null
+          },
+          "T": {
+            "median": 220000,
+            "sales": 214,
+            "yoy": 1.1
+          },
+          "F": {
+            "median": 130000,
+            "sales": 146,
+            "yoy": 6.6
+          }
+        },
+        "PL5": {
+          "all": {
+            "median": 197500,
+            "sales": 501,
+            "yoy": 2.9
+          },
+          "D": {
+            "median": 366000,
+            "sales": 27,
+            "yoy": 2.7
+          },
+          "S": {
+            "median": 220000,
+            "sales": 184,
+            "yoy": 4.8
+          },
+          "T": {
+            "median": 190500,
+            "sales": 244,
+            "yoy": 1.9
+          },
+          "F": {
+            "median": 122500,
+            "sales": 46,
+            "yoy": 22.2
+          }
+        },
+        "PL6": {
+          "all": {
+            "median": 240000,
+            "sales": 585,
+            "yoy": 3.1
+          },
+          "D": {
+            "median": 395000,
+            "sales": 122,
+            "yoy": 0.0
+          },
+          "S": {
+            "median": 280000,
+            "sales": 162,
+            "yoy": 2.9
+          },
+          "T": {
+            "median": 210000,
+            "sales": 263,
+            "yoy": 5.0
+          },
+          "F": {
+            "median": 138500,
+            "sales": 38,
+            "yoy": -4.5
+          }
+        },
+        "PL7": {
+          "all": {
+            "median": 265000,
+            "sales": 499,
+            "yoy": 1.9
+          },
+          "D": {
+            "median": 421000,
+            "sales": 92,
+            "yoy": 3.3
+          },
+          "S": {
+            "median": 275000,
+            "sales": 227,
+            "yoy": 2.8
+          },
+          "T": {
+            "median": 210000,
+            "sales": 135,
+            "yoy": -4.5
+          },
+          "F": {
+            "median": 145000,
+            "sales": 45,
+            "yoy": 3.6
+          }
+        },
+        "PL8": {
+          "all": {
+            "median": 430000,
+            "sales": 77,
+            "yoy": -11.4
+          },
+          "D": {
+            "median": 557500,
+            "sales": 38,
+            "yoy": -19.1
+          },
+          "S": {
+            "median": 282500,
+            "sales": 11,
+            "yoy": null
+          },
+          "T": {
+            "median": 315000,
+            "sales": 17,
+            "yoy": null
+          },
+          "F": {
+            "median": 341000,
+            "sales": 11,
+            "yoy": null
+          }
+        },
+        "PL9": {
+          "all": {
+            "median": 310000,
+            "sales": 566,
+            "yoy": 0.4
+          },
+          "D": {
+            "median": 420000,
+            "sales": 167,
+            "yoy": 4.9
+          },
+          "S": {
+            "median": 300000,
+            "sales": 237,
+            "yoy": 0.3
+          },
+          "T": {
+            "median": 258500,
+            "sales": 108,
+            "yoy": -2.9
+          },
+          "F": {
+            "median": 171500,
+            "sales": 54,
+            "yoy": 5.5
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-09",
+      "label": "September 2026",
+      "start": "2025-10-01",
+      "end": "2026-09-30",
+      "source": "HM Land Registry yearly Price Paid Data, retrieved 2026-12-04",
+      "areas": {
+        "PL1": {
+          "all": {
+            "median": 180000,
+            "sales": 302,
+            "yoy": -2.7
+          },
+          "D": {
+            "median": 445000,
+            "sales": 2,
+            "yoy": null
+          },
+          "S": {
+            "median": 162000,
+            "sales": 8,
+            "yoy": null
+          },
+          "T": {
+            "median": 250000,
+            "sales": 101,
+            "yoy": 4.2
+          },
+          "F": {
+            "median": 149000,
+            "sales": 191,
+            "yoy": -6.9
+          }
+        },
+        "PL2": {
+          "all": {
+            "median": 209000,
+            "sales": 432,
+            "yoy": 9.4
+          },
+          "D": {
+            "median": 310000,
+            "sales": 9,
+            "yoy": null
+          },
+          "S": {
+            "median": 243000,
+            "sales": 125,
+            "yoy": -2.8
+          },
+          "T": {
+            "median": 204000,
+            "sales": 241,
+            "yoy": 9.1
+          },
+          "F": {
+            "median": 120000,
+            "sales": 57,
+            "yoy": 2.1
+          }
+        },
+        "PL3": {
+          "all": {
+            "median": 259000,
+            "sales": 424,
+            "yoy": 1.6
+          },
+          "D": {
+            "median": 401000,
+            "sales": 32,
+            "yoy": 6.9
+          },
+          "S": {
+            "median": 281500,
+            "sales": 130,
+            "yoy": 0.1
+          },
+          "T": {
+            "median": 254000,
+            "sales": 210,
+            "yoy": 3.7
+          },
+          "F": {
+            "median": 140250,
+            "sales": 52,
+            "yoy": -6.5
+          }
+        },
+        "PL4": {
+          "all": {
+            "median": 195000,
+            "sales": 379,
+            "yoy": -1.3
+          },
+          "D": {
+            "median": 236250,
+            "sales": 2,
+            "yoy": null
+          },
+          "S": {
+            "median": 244975,
+            "sales": 14,
+            "yoy": null
+          },
+          "T": {
+            "median": 220000,
+            "sales": 218,
+            "yoy": 1.2
+          },
+          "F": {
+            "median": 130000,
+            "sales": 145,
+            "yoy": 5.5
+          }
+        },
+        "PL5": {
+          "all": {
+            "median": 197000,
+            "sales": 494,
+            "yoy": 1.8
+          },
+          "D": {
+            "median": 375000,
+            "sales": 25,
+            "yoy": 8.7
+          },
+          "S": {
+            "median": 215000,
+            "sales": 178,
+            "yoy": 1.9
+          },
+          "T": {
+            "median": 191000,
+            "sales": 248,
+            "yoy": 2.1
+          },
+          "F": {
+            "median": 122000,
+            "sales": 43,
+            "yoy": 17.7
+          }
+        },
+        "PL6": {
+          "all": {
+            "median": 237500,
+            "sales": 561,
+            "yoy": 1.1
+          },
+          "D": {
+            "median": 397500,
+            "sales": 111,
+            "yoy": 1.1
+          },
+          "S": {
+            "median": 279000,
+            "sales": 162,
+            "yoy": 3.3
+          },
+          "T": {
+            "median": 210000,
+            "sales": 252,
+            "yoy": 2.4
+          },
+          "F": {
+            "median": 133750,
+            "sales": 36,
+            "yoy": -8.4
+          }
+        },
+        "PL7": {
+          "all": {
+            "median": 262000,
+            "sales": 505,
+            "yoy": 0.8
+          },
+          "D": {
+            "median": 425000,
+            "sales": 91,
+            "yoy": 4.9
+          },
+          "S": {
+            "median": 275000,
+            "sales": 232,
+            "yoy": 2.9
+          },
+          "T": {
+            "median": 210000,
+            "sales": 140,
+            "yoy": -5.5
+          },
+          "F": {
+            "median": 152500,
+            "sales": 42,
+            "yoy": 8.0
+          }
+        },
+        "PL8": {
+          "all": {
+            "median": 425000,
+            "sales": 73,
+            "yoy": -9.6
+          },
+          "D": {
+            "median": 577500,
+            "sales": 36,
+            "yoy": -4.1
+          },
+          "S": {
+            "median": 281250,
+            "sales": 12,
+            "yoy": null
+          },
+          "T": {
+            "median": 290000,
+            "sales": 15,
+            "yoy": null
+          },
+          "F": {
+            "median": 293000,
+            "sales": 10,
+            "yoy": null
+          }
+        },
+        "PL9": {
+          "all": {
+            "median": 313000,
+            "sales": 540,
+            "yoy": 2.6
+          },
+          "D": {
+            "median": 419500,
+            "sales": 160,
+            "yoy": 4.9
+          },
+          "S": {
+            "median": 300000,
+            "sales": 221,
+            "yoy": 0.0
+          },
+          "T": {
+            "median": 260000,
+            "sales": 105,
+            "yoy": -1.9
+          },
+          "F": {
+            "median": 164000,
+            "sales": 54,
+            "yoy": 0.8
+          }
+        }
+      }
+    },
+    {
+      "month": "2026-10",
+      "label": "October 2026",
+      "start": "2025-11-01",
+      "end": "2026-10-31",
+      "source": "HM Land Registry yearly Price Paid Data, retrieved 2026-12-04",
+      "areas": {
+        "PL1": {
+          "all": {
+            "median": 182000,
+            "sales": 283,
+            "yoy": 0.6
+          },
+          "D": {
+            "median": 510000,
+            "sales": 3,
+            "yoy": null
+          },
+          "S": {
+            "median": 162000,
+            "sales": 8,
+            "yoy": null
+          },
+          "T": {
+            "median": 249500,
+            "sales": 94,
+            "yoy": 3.1
+          },
+          "F": {
+            "median": 149500,
+            "sales": 178,
+            "yoy": -3.9
+          }
+        },
+        "PL2": {
+          "all": {
+            "median": 207500,
+            "sales": 405,
+            "yoy": 8.6
+          },
+          "D": {
+            "median": 282500,
+            "sales": 9,
+            "yoy": null
+          },
+          "S": {
+            "median": 240000,
+            "sales": 119,
+            "yoy": -4.0
+          },
+          "T": {
+            "median": 201000,
+            "sales": 226,
+            "yoy": 7.2
+          },
+          "F": {
+            "median": 120000,
+            "sales": 51,
+            "yoy": 2.8
+          }
+        },
+        "PL3": {
+          "all": {
+            "median": 255000,
+            "sales": 395,
+            "yoy": 0.0
+          },
+          "D": {
+            "median": 392000,
+            "sales": 27,
+            "yoy": 4.5
+          },
+          "S": {
+            "median": 280500,
+            "sales": 120,
+            "yoy": -0.5
+          },
+          "T": {
+            "median": 254000,
+            "sales": 198,
+            "yoy": 5.8
+          },
+          "F": {
+            "median": 140250,
+            "sales": 50,
+            "yoy": -6.8
+          }
+        },
+        "PL4": {
+          "all": {
+            "median": 195600,
+            "sales": 355,
+            "yoy": -1.0
+          },
+          "D": {
+            "median": 236250,
+            "sales": 2,
+            "yoy": null
+          },
+          "S": {
+            "median": 249500,
+            "sales": 15,
+            "yoy": null
+          },
+          "T": {
+            "median": 220000,
+            "sales": 204,
+            "yoy": 0.0
+          },
+          "F": {
+            "median": 130000,
+            "sales": 134,
+            "yoy": 6.6
+          }
+        },
+        "PL5": {
+          "all": {
+            "median": 200000,
+            "sales": 465,
+            "yoy": 3.8
+          },
+          "D": {
+            "median": 372500,
+            "sales": 24,
+            "yoy": 8.0
+          },
+          "S": {
+            "median": 215000,
+            "sales": 174,
+            "yoy": 2.4
+          },
+          "T": {
+            "median": 192000,
+            "sales": 221,
+            "yoy": 2.7
+          },
+          "F": {
+            "median": 118250,
+            "sales": 46,
+            "yoy": 9.5
+          }
+        },
+        "PL6": {
+          "all": {
+            "median": 235000,
+            "sales": 515,
+            "yoy": -1.9
+          },
+          "D": {
+            "median": 400000,
+            "sales": 100,
+            "yoy": 1.3
+          },
+          "S": {
+            "median": 276500,
+            "sales": 150,
+            "yoy": 1.7
+          },
+          "T": {
+            "median": 210000,
+            "sales": 232,
+            "yoy": 1.7
+          },
+          "F": {
+            "median": 137500,
+            "sales": 33,
+            "yoy": -5.2
+          }
+        },
+        "PL7": {
+          "all": {
+            "median": 262000,
+            "sales": 461,
+            "yoy": 0.8
+          },
+          "D": {
+            "median": 428500,
+            "sales": 81,
+            "yoy": 6.5
+          },
+          "S": {
+            "median": 275000,
+            "sales": 219,
+            "yoy": 2.8
+          },
+          "T": {
+            "median": 207500,
+            "sales": 123,
+            "yoy": -5.7
+          },
+          "F": {
+            "median": 150625,
+            "sales": 38,
+            "yoy": 3.9
+          }
+        },
+        "PL8": {
+          "all": {
+            "median": 425000,
+            "sales": 68,
+            "yoy": -12.0
+          },
+          "D": {
+            "median": 577500,
+            "sales": 34,
+            "yoy": -6.9
+          },
+          "S": {
+            "median": 282500,
+            "sales": 11,
+            "yoy": null
+          },
+          "T": {
+            "median": 285000,
+            "sales": 13,
+            "yoy": null
+          },
+          "F": {
+            "median": 293000,
+            "sales": 10,
+            "yoy": null
+          }
+        },
+        "PL9": {
+          "all": {
+            "median": 310000,
+            "sales": 500,
+            "yoy": 0.8
+          },
+          "D": {
+            "median": 420000,
+            "sales": 147,
+            "yoy": 5.1
+          },
+          "S": {
+            "median": 299999,
+            "sales": 209,
+            "yoy": -0.0
+          },
+          "T": {
+            "median": 260000,
+            "sales": 94,
+            "yoy": -1.9
+          },
+          "F": {
+            "median": 162500,
+            "sales": 50,
+            "yoy": -1.5
+          }
+        }
+      }
+    }
+  ]
+}
