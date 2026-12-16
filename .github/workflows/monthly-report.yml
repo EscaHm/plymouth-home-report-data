@@ -8,7 +8,7 @@ on:
       - 'docs/**'
       - '.github/workflows/monthly-report.yml'
   schedule:
-    # Check daily. Download the large Land Registry files only when a new edition is released.
+    # Check daily. Download large Land Registry files only after a new release.
     - cron: '43 10 * * *'
 
 permissions:
@@ -21,12 +21,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh-and-publish:
+  refresh-and-package:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Download report files from this repository
         uses: actions/checkout@v4
@@ -55,15 +52,29 @@ jobs:
           git commit -m 'Update Plymouth Home Report data'
           git push
 
-      # Explicit deployment is essential. Changes pushed by GITHUB_TOKEN
-      # don't automatically trigger a GitHub Pages branch-based rebuild.
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Prepare the public data feed
+      - name: Prepare public data feed
         uses: actions/upload-pages-artifact@v4
         with:
           path: docs
+
+  deploy-report:
+    needs: refresh-and-package
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Work around GitHub's occasional delay before an uploaded artifact is visible.
+      - name: Allow GitHub to index uploaded artifact
+        run: sleep 60
 
       - name: Publish feed to GitHub Pages
         id: deployment
